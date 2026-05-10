@@ -1,31 +1,31 @@
 <Project Sdk="Microsoft.NET.Sdk">
-	<PropertyGroup>
-		<OutputType>WinExe</OutputType>
-		<TargetFramework>net8.0</TargetFramework>
-		<Nullable>enable</Nullable>
-		<BuiltInComInteropSupport>true</BuiltInComInteropSupport>
-		<ApplicationManifest>app.manifest</ApplicationManifest>
-		<AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
-		<RootNamespace>LumaChat</RootNamespace>
-	</PropertyGroup>
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
 
 	<ItemGroup>
-		<!-- Сама Avalonia -->
+		<!-- ���� Avalonia -->
 		<PackageReference Include="Avalonia" Version="11.1.0" />
 		<PackageReference Include="Avalonia.Desktop" Version="11.1.0" />
-		<!-- Тема Fluent (можно заменить на Simple или свою) -->
+		<!-- ���� Fluent (����� �������� �� Simple ��� ����) -->
 		<PackageReference Include="Avalonia.Themes.Fluent" Version="11.1.0" />
-		<!-- Для Win32-диалогов (ТОЛЬКО если не нужна кроссплатформа; иначе удалите и используйте IStorageProvider) -->
+		<!-- ��� Win32-�������� (������ ���� �� ����� ��������������; ����� ������� � ����������� IStorageProvider) -->
 		<!-- <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" /> -->
 
 		<!-- CommunityToolkit.Mvvm -->
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
 
-		<!-- System.Text.Json уже встроен в .NET, но можно указать явно -->
+		<!-- System.Text.Json ��� ������� � .NET, �� ����� ������� ���� -->
 	</ItemGroup>
 
 	<ItemGroup>
-		<!-- Основные ссылки на файлы (обычно генерируются средой) -->
+		<!-- �������� ������ �� ����� (������ ������������ ������) -->
 		<Compile Update="**\*.cs" />
 	</ItemGroup>
 </Project>

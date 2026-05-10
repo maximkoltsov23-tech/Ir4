@@ -1,7 +1,4 @@
-using System.Linq;
-using Avalonia;
-using Avalonia.Controls;
-using Avalonia.Controls.ApplicationLifetimes;
+using Microsoft.Win32;
 
 namespace LumaChat.Services;
 
@@ -9,18 +6,11 @@ public sealed class DialogService : IDialogService
 {
     public string? PickFileToSend()
     {
-        if (Application.Current?.ApplicationLifetime is not IClassicDesktopStyleApplicationLifetime desktop ||
-            desktop.MainWindow is null)
-        {
-            return null;
-        }
-
         var dialog = new OpenFileDialog
         {
             Title = "Выберите файл",
-            AllowMultiple = false
+            Filter = "Все файлы|*.*"
         };
-
-        return dialog.ShowAsync(desktop.MainWindow).GetAwaiter().GetResult()?.FirstOrDefault();
+        return dialog.ShowDialog() == true ? dialog.FileName : null;
     }
 }
