@@ -1,8 +1,14 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             x:Class="LumaChat.App"
-             RequestedThemeVariant="Dark">
-    <Application.Styles>
-        <FluentTheme />
-    </Application.Styles>
+             x:Class="LumaChat.App">
+	<Application.Styles>
+		<!-- Светлая тема Fluent. Можно изменить на Dark или добавить переключение -->
+		<FluentTheme />
+	</Application.Styles>
+
+	<Application.Resources>
+		<!-- Здесь можно определять глобальные ресурсы: цвета, конвертеры, стили -->
+		<!-- Например, если захотите использовать конвертер в разметке глобально,
+             но пока в проекте он используется локально в MainWindow.axaml, это не обязательно -->
+	</Application.Resources>
 </Application>

@@ -3,6 +3,7 @@ using Avalonia.Input;
 using Avalonia.Interactivity;
 using LumaChat.Models;
 using LumaChat.ViewModels;
+using Avalonia.Threading;
 
 namespace LumaChat.Views;
 

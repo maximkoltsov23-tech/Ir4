@@ -1,6 +1,6 @@
 <Window xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        x:Class="LumaChat.MainWindow"
+        x:Class="LumaChat.Views.MainWindow"
         Title="Luma TCP Chat" Height="720" Width="1200"
         MinHeight="600" MinWidth="1000"
         WindowStartupLocation="CenterScreen"
@@ -19,22 +19,24 @@
             <GradientStop Color="#FF2DE2B0" Offset="0"/>
             <GradientStop Color="#FF599DFF" Offset="1"/>
         </LinearGradientBrush>
+    </Window.Resources>
 
-        <Style x:Key="GlassPanelStyle" TargetType="Border">
+    <Window.Styles>
+        <Style Selector="Border.glassPanel">
             <Setter Property="CornerRadius" Value="24"/>
             <Setter Property="Background" Value="#E00C1424"/>
             <Setter Property="BorderBrush" Value="#4E96D2DC"/>
             <Setter Property="BorderThickness" Value="1"/>
         </Style>
 
-        <Style x:Key="SidebarCardStyle" TargetType="Border">
+        <Style Selector="Border.sidebarCard">
             <Setter Property="CornerRadius" Value="20"/>
             <Setter Property="Background" Value="#D618263D"/>
             <Setter Property="BorderBrush" Value="#4A6CA1B8"/>
             <Setter Property="BorderThickness" Value="1"/>
         </Style>
 
-        <Style x:Key="FieldStyle" TargetType="TextBox">
+        <Style Selector="TextBox.field">
             <Setter Property="Background" Value="#1A1E32"/>
             <Setter Property="Foreground" Value="{StaticResource TextStrong}"/>
             <Setter Property="BorderBrush" Value="#3A6A9DAC"/>
@@ -44,86 +46,43 @@
             <Setter Property="CaretBrush" Value="{StaticResource AccentMint}"/>
         </Style>
 
-        <Style x:Key="RoundedButtonStyle" TargetType="Button">
+        <Style Selector="Button.rounded">
             <Setter Property="Height" Value="36"/>
             <Setter Property="FontWeight" Value="Bold"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Cursor" Value="Hand"/>
             <Setter Property="BorderThickness" Value="0"/>
-            <Setter Property="Template">
-                <ControlTemplate>
-                    <Border x:Name="border" CornerRadius="16" Background="{TemplateBinding Background}">
-                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    </Border>
-                </ControlTemplate>
-            </Setter>
-            <Style.Triggers>
-                <Trigger Property="IsPointerOver" Value="True">
-                    <Setter TargetName="border" Property="Opacity" Value="0.85"/>
-                </Trigger>
-                <Trigger Property="IsPressed" Value="True">
-                    <Setter TargetName="border" Property="Opacity" Value="0.7"/>
-                </Trigger>
-                <Trigger Property="IsEnabled" Value="False">
-                    <Setter TargetName="border" Property="Background" Value="#FF505A6E"/>
-                    <Setter Property="Foreground" Value="#FFA0AABA"/>
-                </Trigger>
-            </Style.Triggers>
+            <Setter Property="CornerRadius" Value="16"/>
         </Style>
 
-        <Style x:Key="SendButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundedButtonStyle}">
-            <Setter Property="Background">
-                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
-                    <GradientStop Color="#FF2DE2B0" Offset="0"/>
-                    <GradientStop Color="#FF1CAB94" Offset="1"/>
-                </LinearGradientBrush>
-            </Setter>
+        <Style Selector="Button.send">
+            <Setter Property="Background" Value="#FF1CAB94"/>
         </Style>
 
-        <Style x:Key="ClearButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundedButtonStyle}">
-            <Setter Property="Background">
-                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
-                    <GradientStop Color="#FF4A6DA2" Offset="0"/>
-                    <GradientStop Color="#FF5A80BA" Offset="1"/>
-                </LinearGradientBrush>
-            </Setter>
+        <Style Selector="Button.clear">
+            <Setter Property="Background" Value="#FF5A80BA"/>
         </Style>
 
-        <Style x:Key="HostButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundedButtonStyle}">
-            <Setter Property="Background">
-                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
-                    <GradientStop Color="#FF2DE2B0" Offset="0"/>
-                    <GradientStop Color="#FF1AAB8F" Offset="1"/>
-                </LinearGradientBrush>
-            </Setter>
+        <Style Selector="Button.host">
+            <Setter Property="Background" Value="#FF1AAB8F"/>
         </Style>
 
-        <Style x:Key="ConnectButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundedButtonStyle}">
-            <Setter Property="Background">
-                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
-                    <GradientStop Color="#FF599DFF" Offset="0"/>
-                    <GradientStop Color="#FF4179E0" Offset="1"/>
-                </LinearGradientBrush>
-            </Setter>
+        <Style Selector="Button.connect">
+            <Setter Property="Background" Value="#FF4179E0"/>
         </Style>
 
-        <Style x:Key="DisconnectButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundedButtonStyle}">
-            <Setter Property="Background">
-                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
-                    <GradientStop Color="#FFFF6879" Offset="0"/>
-                    <GradientStop Color="#FFD14B5E" Offset="1"/>
-                </LinearGradientBrush>
-            </Setter>
+        <Style Selector="Button.disconnect">
+            <Setter Property="Background" Value="#FFD14B5E"/>
         </Style>
 
-        <Style x:Key="ContactItemStyle" TargetType="Border">
+        <Style Selector="Border.contactItem">
             <Setter Property="CornerRadius" Value="12"/>
             <Setter Property="Margin" Value="0,2"/>
             <Setter Property="Background" Value="#24FFFFFF"/>
             <Setter Property="Cursor" Value="Hand"/>
             <Setter Property="Height" Value="42"/>
         </Style>
-    </Window.Resources>
+    </Window.Styles>
 
     <Grid ColumnDefinitions="320,*">
         <!-- Sidebar -->
@@ -131,7 +90,7 @@
             <StackPanel Margin="16,16,8,16">
 
                 <!-- Hero Card -->
-                <Border Style="{StaticResource GlassPanelStyle}" Height="80" Margin="0,0,0,12">
+                <Border Classes="glassPanel" Height="80" Margin="0,0,0,12">
                     <StackPanel Margin="16,12">
                         <TextBlock Text="LUMA LINK" Foreground="{StaticResource AccentMint}" FontSize="10" FontWeight="Bold"/>
                         <TextBlock Text="TCP Chat" Foreground="{StaticResource TextStrong}" FontSize="20" FontWeight="Bold"/>
@@ -140,7 +99,7 @@
                 </Border>
 
                 <!-- Status Card -->
-                <Border Style="{StaticResource SidebarCardStyle}" Height="64" Margin="0,0,0,12">
+                <Border Classes="sidebarCard" Height="64" Margin="0,0,0,12">
                     <StackPanel Margin="16,8">
                         <TextBlock Text="СТАТУС" Foreground="#80EED5" FontSize="10" FontWeight="Bold" Margin="0,0,0,6"/>
                         <StackPanel Orientation="Horizontal">
@@ -151,46 +110,46 @@
                 </Border>
 
                 <!-- Profile Card -->
-                <Border Style="{StaticResource SidebarCardStyle}" Height="120" Margin="0,0,0,12">
+                <Border Classes="sidebarCard" Height="120" Margin="0,0,0,12">
                     <StackPanel Margin="16,10">
                         <TextBlock Text="ПРОФИЛЬ" Foreground="#80EED5" FontSize="10" FontWeight="Bold" Margin="0,0,0,6"/>
-                        <TextBox Style="{StaticResource FieldStyle}" Height="36" Margin="0,0,0,8"
-                                 Text="{Binding UserName, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBox Classes="field" Height="36" Margin="0,0,0,8"
+                                 Text="{Binding UserName}"/>
                         <TextBlock Text="{Binding LocalIpText}" Foreground="#FFB7CEE0" FontSize="10"/>
                     </StackPanel>
                 </Border>
 
                 <!-- Connection Card -->
-                <Border Style="{StaticResource SidebarCardStyle}" Height="220" Margin="0,0,0,12">
+                <Border Classes="sidebarCard" Height="220" Margin="0,0,0,12">
                     <StackPanel Margin="16,10">
                         <TextBlock Text="ПОДКЛЮЧЕНИЕ" Foreground="#80EED5" FontSize="10" FontWeight="Bold" Margin="0,0,0,6"/>
                         <TextBlock Text="IP другого ПК" Foreground="{StaticResource TextMuted}" FontSize="10" Margin="0,0,0,2"/>
-                        <TextBox Style="{StaticResource FieldStyle}" Height="36" Margin="0,0,0,6"
+                        <TextBox Classes="field" Height="36" Margin="0,0,0,6"
                                  ToolTip.Tip="Введите IP вручную или выберите контакт ниже"
-                                 Text="{Binding IpAddress, UpdateSourceTrigger=PropertyChanged}"/>
+                                 Text="{Binding IpAddress}"/>
                         <TextBlock Text="Порт" Foreground="{StaticResource TextMuted}" FontSize="10" Margin="0,0,0,2"/>
-                        <TextBox Style="{StaticResource FieldStyle}" Height="36" Margin="0,0,0,12"
-                                 Text="{Binding Port, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBox Classes="field" Height="36" Margin="0,0,0,12"
+                                 Text="{Binding Port}"/>
                         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                            <Button Content="Создать" Style="{StaticResource HostButtonStyle}" Width="120" Height="34" Margin="0,0,6,0"
+                            <Button Content="Создать" Classes="rounded host" Width="120" Height="34" Margin="0,0,6,0"
                                     Command="{Binding HostCommand}"/>
-                            <Button Content="Войти" Style="{StaticResource ConnectButtonStyle}" Width="120" Height="34" Margin="6,0,0,0"
+                            <Button Content="Войти" Classes="rounded connect" Width="120" Height="34" Margin="6,0,0,0"
                                     Command="{Binding ConnectCommand}"/>
                         </StackPanel>
                     </StackPanel>
                 </Border>
 
                 <!-- Active Contacts Card -->
-                <Border Style="{StaticResource SidebarCardStyle}" Height="220" Margin="0,0,0,12">
+                <Border Classes="sidebarCard" Height="220" Margin="0,0,0,12">
                     <StackPanel Margin="16,10">
                         <TextBlock Text="АКТИВНЫЕ КОНТАКТЫ" Foreground="#80EED5" FontSize="10" FontWeight="Bold" Margin="0,0,0,6"/>
-                        <Button Content="Обновить" Style="{StaticResource ClearButtonStyle}" Height="30" Margin="0,0,0,8"
+                        <Button Content="Обновить" Classes="rounded clear" Height="30" Margin="0,0,0,8"
                                 Command="{Binding RefreshContactsCommand}"/>
                         <ScrollViewer MaxHeight="110" VerticalScrollBarVisibility="Auto">
                             <ItemsControl ItemsSource="{Binding Contacts}">
                                 <ItemsControl.ItemTemplate>
                                     <DataTemplate>
-                                        <Border Style="{StaticResource ContactItemStyle}"
+                                        <Border Classes="contactItem"
                                                 PointerPressed="OnContactPointerPressed"
                                                 Tag="{Binding}">
                                             <Grid Margin="8,4" ColumnDefinitions="Auto,*">
@@ -210,13 +169,13 @@
                     </StackPanel>
                 </Border>
 
-                <Button Content="Отключиться" Style="{StaticResource DisconnectButtonStyle}" Height="38" Margin="0,0,0,8"
+                <Button Content="Отключиться" Classes="rounded disconnect" Height="38" Margin="0,0,0,8"
                         Command="{Binding DisconnectCommand}"/>
             </StackPanel>
         </ScrollViewer>
 
         <!-- Chat Area -->
-        <Border Grid.Column="1" Margin="8,16,16,16" Style="{StaticResource GlassPanelStyle}">
+        <Border Grid.Column="1" Margin="8,16,16,16" Classes="glassPanel">
             <Grid RowDefinitions="Auto,*,Auto">
                 <!-- Header -->
                 <Grid Grid.Row="0" Margin="20,12,20,8" ColumnDefinitions="Auto,*,Auto,Auto">
@@ -229,7 +188,7 @@
                         <TextBlock Text="Сообщения идут напрямую, без сервера и без интернета" Foreground="{StaticResource TextMuted}" FontSize="10"/>
                     </StackPanel>
 
-                    <Button Grid.Column="2" Content="Очистить" Style="{StaticResource ClearButtonStyle}" Width="100" Height="34" Margin="0,0,12,0"
+                    <Button Grid.Column="2" Content="Очистить" Classes="rounded clear" Width="100" Height="34" Margin="0,0,12,0"
                             Command="{Binding ClearHistoryCommand}"/>
 
                     <Border Grid.Column="3" Background="#E517253A" CornerRadius="20" Padding="16,6" Height="38">
@@ -257,24 +216,11 @@
                                                 <TextBlock Text=" / " Foreground="#9BAEC3" FontSize="10"/>
                                                 <TextBlock Text="{Binding Time}" Foreground="#9BAEC3" FontSize="10"/>
                                             </StackPanel>
-                                            <Button Grid.Column="1" FontSize="10" Padding="8,2" Margin="8,0,0,0"
+                                            <Button Grid.Column="1" Content="Перевести" FontSize="10" Padding="8,2" Margin="8,0,0,0"
                                                     IsVisible="{Binding CanTranslate}"
                                                     Command="{Binding $parent[ItemsControl].DataContext.ToggleTranslateCommand}"
                                                     CommandParameter="{Binding}"
-                                                    Background="#33FFFFFF" Foreground="White" BorderThickness="0" Cursor="Hand">
-                                                <Button.Styles>
-                                                    <Style Selector="Button">
-                                                        <Setter Property="Content" Value="🌐 Перевести"/>
-                                                    </Style>
-                                                    <Style Selector="Button[data.IsTranslated=True]">
-                                                        <Setter Property="Content" Value="↺ Оригинал"/>
-                                                    </Style>
-                                                    <Style Selector="Button[data.IsTranslating=True]">
-                                                        <Setter Property="Content" Value="…"/>
-                                                        <Setter Property="IsEnabled" Value="False"/>
-                                                    </Style>
-                                                </Button.Styles>
-                                            </Button>
+                                                    Background="#33FFFFFF" Foreground="White" BorderThickness="0" Cursor="Hand"/>
                                         </Grid>
                                         <TextBlock Grid.Row="1" Text="{Binding Message}" TextWrapping="Wrap" Foreground="White" FontSize="14" Margin="20,4,16,8" MaxWidth="400"/>
 
@@ -296,14 +242,14 @@
                 <!-- Composer -->
                 <Border Grid.Row="2" Background="#F4142034" CornerRadius="20" Padding="12" Margin="12,8,12,12">
                     <Grid ColumnDefinitions="Auto,*,Auto">
-                        <Button Grid.Column="0" Content="+" Style="{StaticResource ClearButtonStyle}" Width="48" Height="36" Margin="0,0,8,0"
+                        <Button Grid.Column="0" Content="+" Classes="rounded clear" Width="48" Height="36" Margin="0,0,8,0"
                                 Command="{Binding AttachCommand}"/>
 
-                        <TextBox x:Name="MessageTextBox" Grid.Column="1" Style="{StaticResource FieldStyle}" MinHeight="36" MaxHeight="80"
-                                 TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
-                                 Text="{Binding ComposedMessage, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBox x:Name="MessageTextBox" Grid.Column="1" Classes="field" MinHeight="36" MaxHeight="80"
+                                 TextWrapping="Wrap" AcceptsReturn="True"
+                                 Text="{Binding ComposedMessage}"/>
 
-                        <Button Grid.Column="2" Content="Отправить" Style="{StaticResource SendButtonStyle}" Width="100" Height="36" Margin="8,0,0,0"
+                        <Button Grid.Column="2" Content="Отправить" Classes="rounded send" Width="100" Height="36" Margin="8,0,0,0"
                                 Command="{Binding SendCommand}"/>
                     </Grid>
                 </Border>

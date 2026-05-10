@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\views\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:views\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\services\\presenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:services\\presenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\services\\translationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:services\\translationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|c:\\users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\chatutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46F69EC-AD4F-6CA4-D240-42ED0C675EC8}|lr4-avalonia.csproj|solutionrelative:chatutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Views\\MainWindow.axaml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-08T20:53:13.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-08T20:52:58.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\app.manifest",
+              "RelativeDocumentMoniker": "app.manifest",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\app.manifest",
+              "RelativeToolTip": "app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-05-08T20:53:06.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PresenceService.cs",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Services\\PresenceService.cs",
+              "RelativeDocumentMoniker": "Services\\PresenceService.cs",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Services\\PresenceService.cs",
+              "RelativeToolTip": "Services\\PresenceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T20:53:05.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Services\\TranslationService.cs",
+              "RelativeDocumentMoniker": "Services\\TranslationService.cs",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Services\\TranslationService.cs",
+              "RelativeToolTip": "Services\\TranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T20:53:04.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T20:53:02.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatUtils.cs",
+              "DocumentMoniker": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\ChatUtils.cs",
+              "RelativeDocumentMoniker": "ChatUtils.cs",
+              "ToolTip": "C:\\Users\\s0rut\\source\\repos\\lr4\\lr4-avalonia\\ChatUtils.cs",
+              "RelativeToolTip": "ChatUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T20:53:01.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
